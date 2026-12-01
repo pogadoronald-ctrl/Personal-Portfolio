@@ -29,11 +29,11 @@
 }
 
 .animate-marquee-left {
-    animation: marquee-left 25s linear infinite;
+    animation: marquee-left 25s linear infinite alternate;
 }
 
 .animate-marquee-right {
-    animation: marquee-right 25s linear infinite;
+    animation: marquee-right 25s linear infinite alternate;
 }
 
 .wave-line {
